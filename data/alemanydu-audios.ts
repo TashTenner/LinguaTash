@@ -150,10 +150,11 @@ export const clases: AudioTrack[] = [
   {
     clase: 11,
     titulo: 'Clase 11',
-    resumen: '',
+    resumen:
+      'Los números hasta el treinta, los dientes, las ocho palabras del aula y los cinco vehículos.',
     archivo: 'ayd_pre_a1_c11.mp3',
-    duracion: 0,
-    disponible: false,
+    duracion: 445,
+    disponible: true,
   },
   {
     clase: 12,
