@@ -666,15 +666,26 @@ Mono, 44.1 kHz, MP3 at 96 kbps, loudness normalised to -16 LUFS in two passes,
 true peak at **-5 dBTP** with an 80 Hz high pass.
 
 - **`TP=-5`, and the number is measured, not guessed.** The MP3 encoder
-  overshoots the true peak of the PCM it came from by about 2.75 dB, very
-  consistently: measured across classes 1 and 2, `TP=-3` lands at -0.28 dBTP,
-  `-4` at -1.25, `-5` at -2.2, `-6` at -3.15. At `-3` the finished file sits
-  against zero, which is why the ceiling is lower than it looks like it should
-  be. Do not raise it back without re-measuring.
-- **Do not lower it past -5 either.** The limiter also drags integrated
+  overshoots the true peak of the PCM it came from: measured across classes 1
+  and 2, `TP=-3` lands at -0.28 dBTP, `-4` at -1.25, `-5` at -2.2, `-6` at
+  -3.15, an overshoot of about 2.75 dB. At `-3` the finished file sits against
+  zero, which is why the ceiling is lower than it looks like it should be. Do
+  not raise it back without re-measuring.
+- **The overshoot is not as consistent as those two classes suggested.** This
+  file used to say "very consistently" on the strength of classes 1 and 2.
+  Eleven classes in, it runs 2.7 to 3.4 dB, and the two widest are the two most
+  recent: class 10 published at -1.70 dBTP and class 11 at -1.61, against -2.0
+  to -2.3 for the first nine. It does not track input level, which on those two
+  takes was the lowest of the course. It depends on the material.
+- **So the real margin against the -1 dBTP check is 0.6 dB, not 1.3.** If a
+  class ever lands above -1, the script refuses to publish and uploads nothing.
+  Nothing is wrong with the recording. Lower the encode ceiling to `TP=-6`,
+  re-derive both numbers against that same take with `--calibrar`, and publish.
+  Budget half an hour on a Monday evening for it.
+- **Do not lower it past -5 pre-emptively.** The limiter also drags integrated
   loudness down: at `TP=-6` class 2 lands at -16.86 LUFS, so the margin gained
-  on peak is lost on loudness. -5 is where both margins are comfortable, a
-  little over a decibel on each.
+  on peak is lost on loudness. That is the trade to make when a track is
+  actually rejected, not before.
 - **Two passes, not one.** The first measures, the second applies the measured
   values. Single pass loudnorm is a rough live estimate and drifts between
   tracks, which is exactly the inconsistency being avoided.
