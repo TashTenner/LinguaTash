@@ -184,7 +184,12 @@ export const entdeckerkreis2026: Jahrgang = {
       zwischenDenSamstagen:
         'helfen ist ein Wort, das man nicht erklären muss, sondern tun lässt. Gib Eurem Kind eine echte Aufgabe, keine erfundene: den Tisch decken, die Wäsche aussortieren, den Einkauf tragen. Und dann sprecht mit, was passiert. Du hilfst mir mit den Tellern. Jetzt hast Du mir geholfen. Mehr braucht es nicht. Eine Sache noch, weil sie zweisprachigen Kindern fast immer verlorengeht: helfen steht mit dem Dativ. Ich helfe Dir, nicht ich helfe Dich. Korrigiert das nicht, sondern sagt den richtigen Satz einfach daneben. Das reicht, wenn es oft genug passiert.',
     },
-    { datum: '2026-11-28', inhalt: 7 },
+    {
+      datum: '2026-11-28',
+      inhalt: 7,
+      zwischenDenSamstagen:
+        'warten ist das einzige Wort der Woche, das Ihr nicht herstellen müsst. Es passiert ohnehin ständig: an der Ampel, vor dem Aufzug, bis das Essen fertig ist, bis der Bus kommt. Sagt es in diesen Momenten einfach mit. Wir warten auf den Bus. Jetzt warten wir, bis der Ofen fertig ist. Eine Sache lohnt sich dabei besonders, weil sie zweisprachigen Kindern fast immer verlorengeht: warten steht mit auf und dem Akkusativ. Ich warte auf Dich, nicht ich warte Dich. Im Spanischen braucht esperar keine Präposition, deshalb fällt sie im Deutschen weg. Korrigiert das nicht, sondern sagt den richtigen Satz einfach daneben. Das reicht, wenn es oft genug passiert. Und dann gibt es diese Woche noch etwas, das kein Wort ist, sondern ein Abend: stellt am fünften Dezember gemeinsam die Schuhe vor die Tür und schaut am sechsten hinein. Es muss nichts Großes darin sein, ein Apfel und eine Nuss reichen vollkommen. Beim nächsten Mal fragen wir im Unterricht, was in den Schuhen war, und dann hat jedes Kind etwas zu erzählen.',
+    },
     { datum: '2026-12-12', inhalt: 8 },
     { datum: '2027-01-16', inhalt: 9 },
     { datum: '2027-01-30', inhalt: 10 },
@@ -306,7 +311,15 @@ export const aufnahmen: Aufnahme[] = [
     dauer: 685,
     verfuegbar: true,
   },
-  ...Array.from({ length: 14 }, (_, i) => leer(i + 7)),
+  {
+    ...leer(7),
+    titel: 'Erst eins, dann zwei',
+    wortDerWoche: 'warten',
+    formeln: ['Warte bitte kurz.', 'Ich warte auf Dich.', 'Im Advent warten wir auf Weihnachten.'],
+    dauer: 608,
+    verfuegbar: true,
+  },
+  ...Array.from({ length: 13 }, (_, i) => leer(i + 8)),
 ]
 
 /**
