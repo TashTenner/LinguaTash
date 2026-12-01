@@ -188,7 +188,7 @@ export const entdeckerkreis2026: Jahrgang = {
       datum: '2026-11-28',
       inhalt: 7,
       zwischenDenSamstagen:
-        'warten ist das einzige Wort der Woche, das Ihr nicht herstellen müsst. Es passiert ohnehin ständig: an der Ampel, vor dem Aufzug, bis das Essen fertig ist, bis der Bus kommt. Sagt es in diesen Momenten einfach mit. Wir warten auf den Bus. Jetzt warten wir, bis der Ofen fertig ist. Eine Sache lohnt sich dabei besonders, weil sie zweisprachigen Kindern fast immer verlorengeht: warten steht mit auf und dem Akkusativ. Ich warte auf Dich, nicht ich warte Dich. Im Spanischen braucht esperar keine Präposition, deshalb fällt sie im Deutschen weg. Korrigiert das nicht, sondern sagt den richtigen Satz einfach daneben. Das reicht, wenn es oft genug passiert. Und dann gibt es diese Woche noch etwas, das kein Wort ist, sondern ein Abend: stellt am fünften Dezember gemeinsam die Schuhe vor die Tür und schaut am sechsten hinein. Es muss nichts Großes darin sein, ein Apfel und eine Nuss reichen vollkommen. Beim nächsten Mal fragen wir im Unterricht, was in den Schuhen war, und dann hat jedes Kind etwas zu erzählen.',
+        'warten ist das einzige Wort der Woche, das Ihr nicht herstellen müsst. Es passiert ohnehin ständig: an der Ampel, vor dem Aufzug, bis das Essen fertig ist, bis der Bus kommt. Sagt es in diesen Momenten einfach mit. Wir warten auf den Bus. Jetzt warten wir, bis der Ofen fertig ist.',
     },
     { datum: '2026-12-12', inhalt: 8 },
     { datum: '2027-01-16', inhalt: 9 },
@@ -316,6 +316,7 @@ export const aufnahmen: Aufnahme[] = [
     titel: 'Erst eins, dann zwei',
     wortDerWoche: 'warten',
     formeln: ['Warte bitte kurz.', 'Ich warte auf Dich.', 'Im Advent warten wir auf Weihnachten.'],
+    stattBuch: 'eine freie Nacherzählung der Nikolausgeschichte',
     dauer: 608,
     verfuegbar: true,
   },
