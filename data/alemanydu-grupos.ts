@@ -152,7 +152,10 @@ export const grupoMiercoles: Grupo = {
     { fecha: '2027-01-06', motivo: 'Reyes' },
     { fecha: '2027-03-24', motivo: 'Semana Santa' },
   ],
-  sueltos: [{ id: 'sankt-martin', clase: 5 }],
+  sueltos: [
+    { id: 'sankt-martin', clase: 5 },
+    { id: 'weihnachten', clase: 10 },
+  ],
   cierreCalendario: 'La última clase del curso es el miércoles 16 de junio de 2027.',
 }
 

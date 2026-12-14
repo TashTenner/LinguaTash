@@ -159,10 +159,11 @@ export const clases: AudioTrack[] = [
   {
     clase: 12,
     titulo: 'Clase 12',
-    resumen: '',
+    resumen:
+      'Las palabras de la familia, los números hasta el treinta y todo lo del aula en singular y en plural.',
     archivo: 'ayd_pre_a1_c12.mp3',
-    duracion: 0,
-    disponible: false,
+    duracion: 411,
+    disponible: true,
   },
   {
     clase: 13,
@@ -379,6 +380,16 @@ export const sueltos: AudioSuelto[] = [
       'Las dos canciones de la fiesta alemana de los faroles, para cantar en casa y en el desfile.',
     archivo: 'ayd_sankt_martin.mp3',
     duracion: 224,
+    disponible: true,
+  },
+  {
+    id: 'weihnachten',
+    titulo: 'La canción de Navidad',
+    etiqueta: 'La canción',
+    resumen:
+      'Una canción de Navidad tradicional alemana, para cantar en casa durante las vacaciones.',
+    archivo: 'ayd_weihnachten.mp3',
+    duracion: 107,
     disponible: true,
   },
 ]
