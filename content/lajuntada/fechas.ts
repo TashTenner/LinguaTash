@@ -149,12 +149,24 @@ export interface ReservaMovida {
 }
 
 export const reservasMovidas: ReservaMovida[] = [
-  // Pagó para el 18 de octubre, pasó con el resto al 15 de noviembre y pidió
-  // posponer otra vez, al 13 de diciembre.
+  // Ana con sus dos chicos. Pagó para el 18 de octubre, pasó con el resto al
+  // 15 de noviembre, pidió posponer al 13 de diciembre y, como el 13 no se
+  // hizo (su madre se lastimó ese domingo), pasa al 17 de enero.
+  //
+  // La reserva aparte que hizo para sus padres en el link del 13 de diciembre
+  // (cs_live_a0pDZ…) se devolvió y se queda en diciembre, marcada devuelta:
+  // sus padres ya no van a estar en enero.
   {
     sessionId: 'cs_live_a11Y7eppf7IwPLWBh6ieFFcjl0YtdULNLR6CyfaQS1OZDyi8B5aEXf4P3O',
     desde: '2026-10-18',
-    a: '2026-12-13',
+    a: '2027-01-17',
+  },
+  // Blanca, con su marido y su hija Julia. Pagó para el 13 de diciembre, que
+  // no se hizo, y en enero no puede: pasa al 14 de febrero.
+  {
+    sessionId: 'cs_live_a07W8EZaG48yuz4fdSdPtJ24QSLgSn817s9aRD1FLuzhxWsLTPDp7lxi3L',
+    desde: '2026-12-13',
+    a: '2027-02-14',
   },
 ]
 
