@@ -698,6 +698,29 @@ true peak at **-5 dBTP** with an 80 Hz high pass.
   and dulls the sibilants, the ich-Laut and the ach-Laut, which are precisely
   what the course teaches. This is the one setting where the whole point of the
   course is at stake.
+- **And check what comes in, not only what goes out.** On 14 December 2026 the
+  handoff for class 12 pointed at `pista12.wav`, which was **16 kHz mono**: a
+  downsample of `Recording (24).wav`, 48 kHz stereo, same duration to the
+  millisecond. 16 kHz caps the audio at 8 kHz, worse than the 22 kHz above, and
+  no amount of re-encoding brings it back.
+
+  The script would have published it. Every check it makes is on the finished
+  MP3, which was a correct 44.1 kHz mono file; nothing looked at the source. It
+  only failed because the resampling also cost 3 LU of measured loudness
+  (-33.21 LUFS against the original's -30.20) and that pushed it out of the
+  tolerance at every encode ceiling. **That was luck, not a check.**
+
+  There is now a guard: the script refuses a `--wav` under 44100 Hz before it
+  encodes anything. Keep it. The failure it prevents is silent, permanent and
+  aimed at the one thing the course exists to teach.
+
+  Two things followed from this and both were dead ends worth not repeating. A
+  single 20 ms transient at 1:23, 3.6 dB above anything else in the take, was
+  limited away and changed the result by nothing at all. The take was then
+  raised 4 dB, to the input level of class 10, and changed the result by
+  nothing at all either. Output loudness here was independent of both input
+  peak and input level, which is what pointed at the source format.
+
 - ID3 tags show on CarPlay, Android Auto and the lock screen of a **downloaded**
   file. Streaming from the page uses the MediaSession metadata the page sets
   instead, so both paths need to stay right.

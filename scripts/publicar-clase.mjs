@@ -253,6 +253,20 @@ if (!copia) morir('falta --copia, la carpeta de respaldo sincronizada con Drive'
 if (!fs.existsSync(copia)) morir(`la carpeta de respaldo no existe: ${copia}`)
 if (!fs.existsSync(CARATULA)) morir(`falta la carátula: ${CARATULA}`)
 
+// El resto del guión comprueba el MP3 que sale, no la calidad de lo que entra.
+// Una toma ya remuestreada a 16 kHz se recodifica a 44.1 kHz sin rechistar y
+// pasa todas las comprobaciones: el corte en 8 kHz se llevó las sibilantes, el
+// ich-Laut y el ach-Laut, que es justamente lo que enseña el curso, y eso no se
+// recupera. Pasó el 14 de diciembre de 2026, cuando el handoff apuntaba a una
+// copia a 16 kHz en vez de a la grabación original.
+const fuente = (sondear(wav).streams ?? []).find((s) => s.codec_type === 'audio') ?? {}
+if (Number(fuente.sample_rate ?? 0) < 44100) {
+  morir(
+    `el WAV viene a ${fuente.sample_rate} Hz, por debajo de 44100. Los agudos ya ` +
+      'están cortados y recodificar no los devuelve. Buscá la grabación original.'
+  )
+}
+
 const nn = String(clase).padStart(2, '0')
 const nombre = suelta ? `ayd_${suelta}.mp3` : `ayd_pre_a1_c${nn}.mp3`
 const queEs = suelta ? tituloSuelta : `Clase ${clase}`
