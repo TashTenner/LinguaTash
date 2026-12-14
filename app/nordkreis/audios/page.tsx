@@ -206,6 +206,7 @@ export default function Seite() {
                   {b.illustration ? `, Bilder von ${b.illustration}` : ''}
                   {b.verlag ? ` · ${b.verlag}` : ''}
                   {b.erstausgabe ? `, ${b.erstausgabe}` : ''}
+                  {b.auflage ? ` · ${b.auflage}` : ''}
                 </span>
                 {b.isbn ? (
                   <span className="block text-sm text-[#9A8F85] dark:text-[#F4EFE8]/60">

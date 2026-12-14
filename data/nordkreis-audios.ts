@@ -87,6 +87,12 @@ export type Buch = {
    * whichever copy a family finds.
    */
   erstausgabe?: number
+  /**
+   * The printing Tash reads from, as printed in it, e.g. `6. Auflage 1986,
+   * Sachsendruck Plauen`. Only when the first edition year is unknown, and
+   * always labelled as a printing, so it is never mistaken for that year.
+   */
+  auflage?: string
   /** Shown, because a book only found secondhand is best searched by ISBN. */
   isbn?: string
 }
@@ -227,8 +233,8 @@ const schneemannMax: Buch = {
   // Idee, Verse und Illustrationen by her, so no separate illustrator.
   autor: 'Eva Hinze',
   verlag: 'Rudolf Arnold Verlag, Leipzig',
-  // Tash's copy is the 6th printing, 1986. The first edition year is not on
-  // it, so none is shown until it is known.
+  // The first edition year is not in Tash's copy, so the printing is shown.
+  auflage: '6. Auflage 1986, Sachsendruck Plauen',
   isbn: '3 7355 0160 5',
 }
 
