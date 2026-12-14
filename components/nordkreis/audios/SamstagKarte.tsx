@@ -67,7 +67,11 @@ export default function SamstagKarte({
       {zwischenDenSamstagen ? (
         <div className="mt-5">
           <p className="text-sm font-semibold">Zwischen den Samstagen</p>
-          <p className="mt-2 leading-relaxed opacity-90">{zwischenDenSamstagen}</p>
+          {zwischenDenSamstagen.split('\n\n').map((absatz) => (
+            <p key={absatz} className="mt-2 leading-relaxed opacity-90">
+              {absatz}
+            </p>
+          ))}
         </div>
       ) : null}
 

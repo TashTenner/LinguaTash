@@ -190,7 +190,12 @@ export const entdeckerkreis2026: Jahrgang = {
       zwischenDenSamstagen:
         'warten ist das einzige Wort der Woche, das Ihr nicht herstellen müsst. Es passiert ohnehin ständig: an der Ampel, vor dem Aufzug, bis das Essen fertig ist, bis der Bus kommt. Sagt es in diesen Momenten einfach mit. Wir warten auf den Bus. Jetzt warten wir, bis der Ofen fertig ist.',
     },
-    { datum: '2026-12-12', inhalt: 8 },
+    {
+      datum: '2026-12-12',
+      inhalt: 8,
+      zwischenDenSamstagen:
+        'Dieses Audio muss fünf Wochen tragen. Bis zum nächsten Samstag ist es das einzige Deutsch, das von Nordkreis kommt, und deshalb ist es ein bisschen länger als sonst. Lasst es öfter laufen als die anderen, im Auto, beim Anziehen, beim Abendessen. Es macht nichts, wenn Ihr es zwanzigmal hört. Genau dafür ist es gemacht.\n\nDas Wort der Woche ist schenken, und daran hängt eine Kleinigkeit, die zweisprachigen Kindern oft verlorengeht: schenken braucht zwei Dinge, eine Person und eine Sache, und die Person steht im Dativ. Ich schenke Dir ein Buch, nicht ich schenke Dich ein Buch. Korrigiert das nicht, sondern sagt den richtigen Satz einfach daneben. Nach ein paar Wochen sitzt er.\n\nUnd dann gibt es diesen Winter noch etwas, das kein Wort ist, sondern eine Frage. Fragt Euer Kind an einem ruhigen Abend: wer bringt bei uns die Geschenke? Bei manchen Familien kommt das Christkind, bei manchen der Weihnachtsmann, bei manchen kommen die Könige, bei manchen alle zusammen. Im Unterricht haben wir gemerkt, dass jedes Kind darauf etwas zu sagen hat und dass keine Antwort falsch ist. Zu Hause ist das genauso.',
+    },
     { datum: '2027-01-16', inhalt: 9 },
     { datum: '2027-01-30', inhalt: 10 },
     { datum: '2027-02-13', inhalt: 11 },
@@ -320,7 +325,20 @@ export const aufnahmen: Aufnahme[] = [
     dauer: 608,
     verfuegbar: true,
   },
-  ...Array.from({ length: 13 }, (_, i) => leer(i + 8)),
+  {
+    ...leer(8),
+    titel: 'Leise, ganz leise',
+    wortDerWoche: 'schenken',
+    formeln: [
+      'Ich schenke Oma ein Bild.',
+      'Was schenkst Du Deinem Freund?',
+      'Opa hat mir ein Buch geschenkt.',
+    ],
+    stattBuch: 'eine freie Nacherzählung der Nikolausgeschichte',
+    dauer: 559,
+    verfuegbar: true,
+  },
+  ...Array.from({ length: 12 }, (_, i) => leer(i + 9)),
 ]
 
 /**
