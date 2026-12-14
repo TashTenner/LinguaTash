@@ -65,8 +65,9 @@ export type Aufnahme = {
    */
   buch?: Buch
   /**
-   * What is read instead when there is no book, e.g. a story Tash tells in her
-   * own words. Shown in the same line on the card, never in the book list.
+   * What is read instead of a book, or alongside one, e.g. a story Tash tells
+   * in her own words. Shown in the same line on the card, never in the book
+   * list.
    */
   stattBuch?: string
   /** Duration in seconds. 0 when not recorded. */
@@ -194,7 +195,7 @@ export const entdeckerkreis2026: Jahrgang = {
       datum: '2026-12-12',
       inhalt: 8,
       zwischenDenSamstagen:
-        'Dieses Audio muss fünf Wochen tragen. Bis zum nächsten Samstag ist es das einzige Deutsch, das von Nordkreis kommt, und deshalb ist es ein bisschen länger als sonst. Lasst es öfter laufen als die anderen, im Auto, beim Anziehen, beim Abendessen. Es macht nichts, wenn Ihr es zwanzigmal hört. Genau dafür ist es gemacht.\n\nDas Wort der Woche ist schenken, und daran hängt eine Kleinigkeit, die zweisprachigen Kindern oft verlorengeht: schenken braucht zwei Dinge, eine Person und eine Sache, und die Person steht im Dativ. Ich schenke Dir ein Buch, nicht ich schenke Dich ein Buch. Korrigiert das nicht, sondern sagt den richtigen Satz einfach daneben. Nach ein paar Wochen sitzt er.\n\nUnd dann gibt es diesen Winter noch etwas, das kein Wort ist, sondern eine Frage. Fragt Euer Kind an einem ruhigen Abend: wer bringt bei uns die Geschenke? Bei manchen Familien kommt das Christkind, bei manchen der Weihnachtsmann, bei manchen kommen die Könige, bei manchen alle zusammen. Im Unterricht haben wir gemerkt, dass jedes Kind darauf etwas zu sagen hat und dass keine Antwort falsch ist. Zu Hause ist das genauso.',
+        'Das Wort der Woche ist schenken, und daran hängt eine Kleinigkeit, die zweisprachigen Kindern oft verlorengeht: schenken braucht zwei Dinge, eine Person und eine Sache. Die Person steht im Dativ, die Sache im Akkusativ. Ich schenke Dir den Ball. Und fragt Euer Kind an einem ruhigen Abend: Wer bringt bei uns die Geschenke? Bei manchen Familien kommt das Christkind, bei manchen der Weihnachtsmann, bei manchen kommen die Könige, bei manchen alle zusammen.',
     },
     { datum: '2027-01-16', inhalt: 9 },
     { datum: '2027-01-30', inhalt: 10 },
@@ -219,6 +220,16 @@ const einSpatz: Buch = {
   // First edition 1982. Tash's copy is the 3rd printing, with no year on it.
   erstausgabe: 1982,
   isbn: '3 7421 0023 8',
+}
+
+const schneemannMax: Buch = {
+  titel: 'Schneemann Max',
+  // Idee, Verse und Illustrationen by her, so no separate illustrator.
+  autor: 'Eva Hinze',
+  verlag: 'Rudolf Arnold Verlag, Leipzig',
+  // Tash's copy is the 6th printing, 1986. The first edition year is not on
+  // it, so none is shown until it is known.
+  isbn: '3 7355 0160 5',
 }
 
 const leer = (inhalt: number): Aufnahme => ({
@@ -334,6 +345,7 @@ export const aufnahmen: Aufnahme[] = [
       'Was schenkst Du Deinem Freund?',
       'Opa hat mir ein Buch geschenkt.',
     ],
+    buch: schneemannMax,
     stattBuch: 'eine freie Nacherzählung der Nikolausgeschichte',
     dauer: 559,
     verfuegbar: true,

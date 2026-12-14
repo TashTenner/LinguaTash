@@ -78,6 +78,7 @@ export default function SamstagKarte({
       {buch ? (
         <p className="mt-5 text-sm text-[#9A8F85] dark:text-[#F4EFE8]/60">
           Wir lesen: <span className="italic">{buch}</span>
+          {stattBuch ? `, und dazu ${stattBuch}` : ''}
         </p>
       ) : stattBuch ? (
         <p className="mt-5 text-sm text-[#9A8F85] dark:text-[#F4EFE8]/60">
