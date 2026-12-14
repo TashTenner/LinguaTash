@@ -98,7 +98,10 @@ export const grupoLunes: Grupo = {
     { fecha: '2027-03-29', motivo: 'Semana Santa' },
     { fecha: '2027-05-17', motivo: 'Festivo local de Barcelona' },
   ],
-  sueltos: [{ id: 'sankt-martin', clase: 8 }],
+  sueltos: [
+    { id: 'sankt-martin', clase: 8 },
+    { id: 'weihnachten', clase: 13 },
+  ],
   ultimoDia: { fecha: '2027-06-21', etiqueta: 'Último día de colegio' },
   cierreCalendario:
     'La última clase prevista es el lunes 14 de junio de 2027. El curso escolar termina el 21 de junio, que también cae en lunes. Todavía no sé si ese día habrá clase: otros años el colegio cerró a las 13:00 el último día, así que lo más probable es que no. En cuanto lo confirmen, mandaré un aviso.',
